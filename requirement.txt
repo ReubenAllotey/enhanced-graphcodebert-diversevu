@@ -1,0 +1,42 @@
+# Core deep learning / transformer stack
+torch==2.1.0
+transformers==4.44.0
+tokenizers==0.19.1
+datasets==2.20.0
+accelerate==0.33.0
+
+# Graph / AST parsing for GraphCodeBERT-style data-flow graph extraction
+tree-sitter==0.21.3
+tree-sitter-c==0.21.4
+tree-sitter-cpp==0.22.3
+networkx==3.3
+
+# Explainability
+shap==0.46.0
+
+# Classical ML baseline + metrics
+scikit-learn==1.5.1
+xgboost==2.1.0
+scipy==1.13.1
+
+# Data handling
+numpy==1.26.4
+pandas==2.2.2
+
+# Statistical testing
+statsmodels==0.14.2
+
+# Experiment tracking / reproducibility
+wandb==0.17.5
+
+# Notebook environment
+jupyter==1.0.0
+ipykernel==6.29.5
+
+# Plotting
+matplotlib==3.9.1
+seaborn==0.13.2
+
+# Utilities
+tqdm==4.66.4
+pyyaml==6.0.1
